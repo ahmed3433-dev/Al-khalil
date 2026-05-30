@@ -1,0 +1,6 @@
+{
+  "name": "Copy of Al-Khalil: Arabic Prosody Analyzer",
+  "description": "An advanced Arabic poetry analyzer that breaks down poems into phonetic writing, metric feet (Taf'ilat), and identifies the poetic meter (Bahr) using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
